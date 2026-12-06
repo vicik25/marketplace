@@ -5,5 +5,6 @@
 export const SUPABASE_CONFIG = {
   url: 'https://YOUR-PROJECT-REF.supabase.co',
   anonKey: 'YOUR-SUPABASE-ANON-KEY',
-  mediaBucket: 'lapakkita-media',
+  mediaBucket: 'lapakkita-media',                     // publik: logo, banner, foto menu, QRIS
+  paymentProofBucket: 'lapakkita-payment-proofs',     // PRIVAT: bukti bayar
 };
